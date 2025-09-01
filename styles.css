@@ -18,61 +18,23 @@ body {
     padding: 20px 0;
 }
 
-/* Header */
-header {
-    background: rgba(0, 0, 0, 0.8);
-    position: fixed;
-    width: 100%;
-    top: 0;
-    z-index: 1000;
-}
-
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-header h1 {
-    font-size: 1.8em;
-    color: #e50914;
-    /* Rote Farbe für Akzente */
-}
-
-nav {
-    text-align: center;
-}
-
-nav ul {
-    list-style: none;
-    display: flex;
-}
-
-nav ul li {
-    margin-left: 20px;
-}
-
-nav ul li a {
-    color: #fff;
-    text-decoration: none;
-    font-weight: 700;
-    transition: color 0.3s;
-}
-
-nav ul li a:hover {
-    color: #e50914;
-}
-
 /* Hero Sektion */
 .hero {
-    height: 100vh;
-    background: url('hero-background.jpg') center/cover no-repeat;
+    min-height: 100vh;
+    padding: 60px 0;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
-    padding-top: 60px;
-    /* Platz für den fixierten Header */
+}
+
+.hero-logo {
+    width: 300px;
+    height: auto;
+    max-width: 80vw;
+    margin-bottom: 40px;
+    object-fit: contain;
+    filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.5));
 }
 
 .hero h2 {
@@ -124,7 +86,7 @@ nav ul li a:hover {
 /* Tourdaten */
 .tour {
     padding: 100px 0;
-    background-color: #121212;
+    background-color: #1e1e1e;
     text-align: center;
 }
 
@@ -145,7 +107,7 @@ nav ul li a:hover {
 /* Footer / Kontakt */
 footer {
     padding: 60px 0;
-    background-color: #1e1e1e;
+    background-color: #121212;
     text-align: center;
 }
 
@@ -159,31 +121,20 @@ footer p {
     margin-bottom: 10px;
 }
 
-.social-media a {
-    margin: 0 10px;
+.footer-text a {
     color: #fff;
-    text-decoration: none;
     transition: color 0.3s;
 }
 
-.social-media a:hover {
+.footer-text a:hover {
     color: #e50914;
 }
 
 /* Responsive Design */
 @media (max-width: 768px) {
-    header .container {
-        flex-direction: column;
-    }
-
-    nav ul {
-        flex-direction: column;
-        margin-top: 10px;
-    }
-
-    nav ul li {
-        margin-left: 0;
-        margin-bottom: 10px;
+    .hero-logo {
+        width: 250px;
+        margin-bottom: 30px;
     }
 
     .hero h2 {
@@ -194,6 +145,7 @@ footer p {
         font-size: 1em;
     }
 }
+
 p {
     color: white;
 }
